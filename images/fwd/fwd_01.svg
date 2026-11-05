@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+<rect width="390" height="844" fill="#F6EAE1"/>
+<text x="28" y="34" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="#3a3f47">9:41</text>
+<rect x="318" y="22" width="44" height="14" rx="4" fill="none" stroke="#3a3f47" stroke-width="1.5"/><rect x="321" y="25" width="30" height="8" rx="2" fill="#3a3f47"/>
+<rect x="24" y="72" width="180" height="22" rx="6" fill="#C79474"/>
+<rect x="24" y="112" width="342" height="190" rx="22" fill="#E8CBB6"/><circle cx="300" cy="180" r="44" fill="#C79474"/>
+<rect x="44" y="140" width="150" height="16" rx="5" fill="#fff"/><rect x="44" y="166" width="110" height="12" rx="4" fill="#fff" fill-opacity=".7"/>
+<rect x="44" y="244" width="120" height="38" rx="19" fill="#C79474"/>
+<rect x="24" y="326" width="106" height="106" rx="18" fill="#fff"/><circle cx="77" cy="368" r="18" fill="#E8CBB6"/><rect x="142" y="326" width="106" height="106" rx="18" fill="#fff"/><circle cx="195" cy="368" r="18" fill="#E8CBB6"/><rect x="260" y="326" width="106" height="106" rx="18" fill="#fff"/><circle cx="313" cy="368" r="18" fill="#E8CBB6"/><rect x="24" y="444" width="106" height="106" rx="18" fill="#fff"/><circle cx="77" cy="486" r="18" fill="#E8CBB6"/><rect x="142" y="444" width="106" height="106" rx="18" fill="#fff"/><circle cx="195" cy="486" r="18" fill="#E8CBB6"/><rect x="260" y="444" width="106" height="106" rx="18" fill="#fff"/><circle cx="313" cy="486" r="18" fill="#E8CBB6"/>
+<rect x="40" y="726" width="310" height="64" rx="14" fill="#ffffff" fill-opacity="0.85"/>
+<text x="195.0" y="754" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#1d2127">FWD, screen 1</text>
+<text x="195.0" y="776" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#5f636b">Placeholder, replace with a real screenshot</text>
+</svg>
