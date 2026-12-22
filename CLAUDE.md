@@ -83,7 +83,7 @@ Vibe Coding tools (Claude Code, Cursor, ChatGPT) use inline SVGs with brand colo
 
 | ID | Name | Year | Platform | Tech |
 |---|---|---|---|---|
-| `nab-business-lending` | NAB Business Lending | 2025–Present | `web` | ReactJS, Spring Boot |
+| `nab-business-lending` | NAB Business Lending | 2025 | `web` | ReactJS, Spring Boot |
 | `thomson-touch` | Thomson Touch Healthcare Super App | 2023–2025 | `mobile` | Flutter, Next.js |
 | `vietcombank-onboarding` | Vietcombank Onboarding App | 2022–2023 | `tablet` | Flutter, Spring Boot |
 | `mypru` | MyPru Insurance Super App | 2022–2023 | `mobile` | Flutter, .NET |

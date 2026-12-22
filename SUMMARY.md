@@ -55,14 +55,14 @@ Beyond coding, focuses on engineering excellence: CI/CD pipelines, code quality 
 ## Projects (13 total, newest → oldest)
 
 ### 1. NAB Business Lending — Core Banking Platform
-- **Year:** 2025 – Present
+- **Year:** 2025
 - **Platform:** Web
 - **Client:** National Australia Bank — one of Australia's "Big Four" banks
-- **Role:** Frontend engineer delivering features for enterprise loan lifecycle management
+- **Role:** Full-stack engineer delivering features for enterprise loan lifecycle management
 - **Tech:** ReactJS, Java, Spring Boot, Node.js, TypeScript
 - **Challenges:** Multi-layered enterprise banking architecture with strict compliance gates; backward-compatible changes for critical financial workflows; 12-person team under governance-heavy release process
 - **Solutions:** Feature-flag-driven release strategy; comprehensive regression test suites; structured collaboration with Confluence docs, cross-team PR reviews; automated linting and type-safe domain models with two-approver policy
-- **Result:** Successfully delivering frontend features for NAB's business lending platform processing full loan lifecycle under strict regulatory compliance
+- **Result:** Delivered full-stack features for NAB's business lending platform processing full loan lifecycle under strict regulatory compliance
 
 ---
 

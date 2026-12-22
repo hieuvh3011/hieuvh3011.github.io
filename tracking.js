@@ -95,7 +95,7 @@
         });
       }, { threshold: 0.3 });
 
-      ['hero', 'about', 'projects', 'skills', 'contact'].forEach(function (id) {
+      ['worries', 'work', 'process', 'pricing', 'faq', 'contact'].forEach(function (id) {
         var el = document.getElementById(id);
         if (el) observer.observe(el);
       });

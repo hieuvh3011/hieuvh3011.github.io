@@ -3,27 +3,27 @@ const PROJECTS = [
     id: 'nab-business-lending',
     platform: 'web',
     name: 'NAB Business Lending - Core Banking Platform',
-    year: '2025 - Present',
+    year: '2025',
     description: 'Enterprise-grade core banking platform managing the full lifecycle of business loans for National Australia Bank, supporting complex lending workflows under strict regulatory compliance.',
     context: {
       client: 'National Australia Bank (NAB) — one of Australia\'s "Big Four" banks, serving millions of business and retail customers.',
       problem: 'NAB\'s business lending operations required a modern platform to manage the full lifecycle of enterprise loans — from application intake through approval, disbursement, and servicing. The platform needed to integrate with NAB\'s core banking systems while meeting Australia\'s stringent financial regulatory and governance requirements.'
     },
     challenges: [
-      'Navigating a multi-layered enterprise banking architecture with strict compliance gates, where every frontend change must pass regulatory review before reaching production',
-      'Implementing backward-compatible frontend changes for critical financial workflows without disrupting ongoing loan processing — any regression could block millions in lending operations',
-      'Coordinating frontend delivery with backend engineers, QA, and business stakeholders across a 12-person team under a governance-heavy release process with limited deployment windows',
+      'Navigating a multi-layered enterprise banking architecture with strict compliance gates, where every change must pass regulatory review before reaching production',
+      'Making backward-compatible changes to critical financial workflows, in both the React frontend and the backend services, without disrupting ongoing loan processing — any regression could block millions in lending operations',
+      'Coordinating delivery with other engineers, QA, and business stakeholders across a 12-person team under a governance-heavy release process with limited deployment windows',
       'Maintaining consistent engineering quality in a large codebase with complex domain logic, where financial calculation errors could have significant business and compliance consequences'
     ],
     solutions: [
-      'Adopted a feature-flag-driven release strategy with staged rollouts, allowing new UI changes to be tested in isolation behind compliance-approved gates before full production deployment',
+      'Adopted a feature-flag-driven release strategy with staged rollouts, allowing new changes to be tested in isolation behind compliance-approved gates before full production deployment',
       'Built comprehensive regression test suites covering critical lending workflows with snapshot testing and contract tests, ensuring backward compatibility across every release cycle',
       'Established a structured collaboration workflow with shared Confluence documentation, cross-team PR reviews, and pre-release sign-off checklists — reducing release cycle friction while maintaining compliance',
       'Enforced strict coding standards through automated linting, type-safe domain models, and mandatory code review with a minimum two-approver policy — catching financial logic errors before they reach QA'
     ],
     techstack: ['ReactJS', 'Java', 'Spring Boot', 'Node.js', 'TypeScript'],
     links: [],
-    result: 'Successfully delivering frontend features for NAB\'s business lending platform, supporting complex enterprise loan workflows used by bank staff across Australia. The platform processes the full loan lifecycle under strict regulatory compliance, serving as a critical tool for NAB\'s business banking operations.',
+    result: 'Delivered full-stack features for NAB\'s business lending platform, from the React screens to the backend services, supporting complex enterprise loan workflows used by bank staff across Australia. The platform processes the full loan lifecycle under strict regulatory compliance, serving as a critical tool for NAB\'s business banking operations.',
     screenshots: []
   },
   {

@@ -17,38 +17,67 @@ const CONFIG = {
 const SHOWCASE = ['elsa', 'fwd', 'vault22', 'thomson-touch'];
 
 /* Case studies with screenshots.
+   `platform` ('mobile' | 'tablet' | 'web') picks the screen frame; a case's screenshots should share one size.
+   `workflow` (text, or a list of steps) fills the "How I worked" row; leave it out to hide the row.
    `detailId` links to the long write-up on project-detail.html (only for projects in projects-data.js). */
 const CASES = {
   'elsa': {
     name: 'ELSA',
+    platform: 'mobile',
     product: 'English speaking coach app',
-    years: '[[Years]]',
-    problem: '[[What problem were ELSA or its learners facing that your work solved?]]',
-    role: 'Full stack, from backend to mobile UI: [[the feature or module you owned]]. Built with an AI-first workflow, with me owning architecture, review and release.',
-    result: '[[Result: what shipped, users reached, rating, or speed of delivery]]',
+    years: '2025–now',
+    problem: "Marketing, sales, product and sometimes ELSA's leadership bring a steady flow of ideas and complaints about the web and mobile apps, and two engineers, me included, cover both. Every request has to become a clear ticket and a tested release, on top of keeping the Cloudflare and AWS setup running.",
+    role: "Product engineer, which at ELSA means doing whatever keeps the product running: writing the code for web, mobile and backend, configuring Cloudflare and AWS, and working out each change with the team that asked for it. I write the Jira tickets myself and agree the edge cases before any code is written. I connected Claude to ELSA's Cloudflare, AWS, GitHub, Jira, Confluence and Google Console through MCP, and built eight agents on the company's Claude account, each with one job and a gate its work has to pass.",
+    workflow: [
+      "A Slack agent reads the team channels, turns complaints into prioritised Jira tickets and reports them to me. An advisor agent reads my meeting transcripts and each ticket, and lists the cases nobody has raised yet, which I settle with the stakeholders.",
+      "Tests come first. A QA agent writes unit, UI and integration tests from the ticket, and a separate agent with none of its context checks them against the ticket. Nothing moves on below 98% coverage.",
+      "A developer agent builds to my checklist: smallest change, no repetition, no needless comments, clean architecture in every service. A reviewer agent checks the code against that checklist only, and code merges once it passes the review and the tests.",
+      "An automation agent keeps its own test repo. After each build it opens the web app, presses every button, diffs the UI and compares each API response. Then I check it by hand.",
+      "An infrastructure agent works through Cloudflare, AWS and Firebase settings and logs with me. Every evening it reviews the week's logs and flags anything unusual, which becomes the next day's ticket.",
+      "Once a week a tuning agent reads the other agents' logs and memory, tightens the steps that missed things and relaxes checks that cost more tokens than they were worth."
+    ],
+    result: "More than 100 features shipped across the web and mobile apps since I joined in July 2025. One of them is Meeting Companion: ELSA's AI joins the user's Google Meet calls and coaches their pronunciation and word choice, live during the call or afterwards from the recording.",
     status: 'Live on App Store and Google Play',
     links: [
-      { label: 'App Store', url: '[[url]]' },
-      { label: 'Google Play', url: '[[url]]' }
+      { label: 'App Store', url: 'https://apps.apple.com/us/app/elsa-speak-english-learning/id1083804886' },
+      { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=us.nobarriers.elsa' },
+      { label: 'Website', url: 'https://elsaspeak.com/' }
     ],
-    shots: ['images/elsa/elsa_01.svg', 'images/elsa/elsa_02.svg', 'images/elsa/elsa_03.svg', 'images/elsa/elsa_04.svg']
+    shots: [
+      'images/elsa/elsa_06_home-coaches.jpg',
+      'images/elsa/elsa_10_meeting-companion.jpg',
+      'images/elsa/elsa_09_scripted-conversation.jpg',
+      'images/elsa/elsa_03_proficiency.jpg',
+      'images/elsa/elsa_05_learning-path.jpg',
+      'images/elsa/elsa_07_discover.jpg'
+    ]
   },
   'fwd': {
     name: 'FWD Insurance',
-    product: 'Insurance app',
-    years: '[[Years]]',
-    problem: '[[What problem were FWD or its customers facing that your work solved?]]',
-    role: 'Full stack, from backend to mobile UI: [[the feature or module you owned]]. Built with an AI-first workflow, with me owning architecture, review and release.',
-    result: '[[Result: what shipped, customers reached, or process made faster]]',
-    status: 'Live on App Store and Google Play',
-    links: [
-      { label: 'App Store', url: '[[url]]' },
-      { label: 'Google Play', url: '[[url]]' }
-    ],
-    shots: ['images/fwd/fwd_01.svg', 'images/fwd/fwd_02.svg', 'images/fwd/fwd_03.svg', 'images/fwd/fwd_04.svg']
+    platform: 'tablet',
+    product: 'Tablet sales app for insurance advisors, Thailand and Vietnam',
+    years: '2026–now',
+    problem: "FWD advisors in Thailand sell life insurance face to face on a tablet, going from a lead, through a needs analysis, to a quoted plan in one sitting. InsureX, a broker that sells FWD policies, also needed its advisors to see which leads were about to expire, log every call and track their week against target.",
+    role: "Freelance full-stack developer maintaining every feature of an app shipped as ten partner-branded builds. The tablet app is React Native and TypeScript and the backend is Java and Spring Boot; for every feature I build both the screens and the backend API. I worked on FWD Vietnam's quotation forms and the full needs analysis flow, then moved to the lead team and built the lead dashboard, lead lists with expiry countdowns, call logging and the manager's lead reassignment flow.",
+    workflow: "Within the tools the insurer approves (Claude Code and Copilot), I set up agents for this codebase. An analyst agent turns each spec into rules and open questions, a developer agent writes the smallest change that meets them, and a tester and a reviewer check it before I sign off. They work from a project knowledge base of 25 verified specs and 27 recorded decisions, so a new ticket starts from what was already agreed.",
+    result: "38 lead stories and fixes shipped in 12 weeks. [[Add: go-live date, or how many advisors use it]]",
+    status: 'Internal app for FWD advisors',
+    links: [],
+    shots: [
+      'images/fwd/fwd_03_lead-tracking-week.jpg',
+      'images/fwd/fwd_02_home-dashboard.jpg',
+      'images/fwd/fwd_04_fna-advice-level.jpg',
+      'images/fwd/fwd_05_fna-financial-status.jpg',
+      'images/fwd/fwd_07_fna-assets-liabilities.jpg',
+      'images/fwd/fwd_10_fna-concerns.jpg',
+      'images/fwd/fwd_13_product-configurator.jpg',
+      'images/fwd/fwd_14_fna-recommended-plan.jpg',
+      'images/fwd/fwd_15_sales-illustration.jpg'
+    ]
   },
   'vault22': {
     name: 'Vault22',
+    platform: 'mobile',
     product: 'Personal finance app, UAE',
     years: '2024–2025',
     problem: 'They needed one finance app across iOS, Android and web, and a way to test product ideas quickly before committing budget to them.',
@@ -65,6 +94,7 @@ const CASES = {
   },
   'thomson-touch': {
     name: 'Thomson Touch',
+    platform: 'mobile',
     product: 'Hospital super-app, Singapore',
     years: '2023–2025',
     problem: 'Patients had to call or visit to book appointments, get admitted or pay, and hospital staff were working across fragmented legacy tools.',
@@ -82,7 +112,7 @@ const CASES = {
 
 /* Earlier work without screenshots: one line each */
 const OTHER_WORK = [
-  { name: 'National Australia Bank', what: 'Business lending platform used by bank staff', years: '2025–now', detailId: 'nab-business-lending' },
+  { name: 'National Australia Bank', what: 'Business lending platform used by bank staff', years: '2025', detailId: 'nab-business-lending' },
   { name: 'Prudential (MyPru)', what: 'Insurance super-app built by several teams at once', years: '2022–2023', detailId: 'mypru' },
   { name: 'Vietcombank', what: 'Tablet app that replaced paper forms for in-branch account opening', years: '2022–2023', detailId: 'vietcombank-onboarding' },
   { name: 'Probit Global', what: 'Real-time crypto trading app', years: '2021–2022', detailId: 'probit' },
@@ -135,7 +165,7 @@ const AUDIENCES = {
       },
       {
         q: 'Is AI-assisted development safe for our codebase?',
-        a: 'Every change is reviewed by me and covered by automated tests before it merges. [[Describe which AI tools you use and how client code and data are protected.]]'
+        a: "Every change is reviewed by me and covered by automated tests before it merges. I only use AI tools the client has approved: Cursor at a bank, Claude Code and Copilot at an insurer, the company's own Claude account at ELSA."
       },
       {
         q: 'Who maintains it after launch?',
